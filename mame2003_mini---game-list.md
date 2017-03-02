@@ -1,4 +1,4 @@
-# The objetive was build a core with great games on less than 5MB.
+## The objetive was build a core with great games on less than 5MB.
 
 ## NAMCO
 
